@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok is Blocked</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            margin: 0;
+            color: white;
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            max-width: 500px;
+        }
+        .block-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        .blocked-message {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #ff4757;
+        }
+        .explanation {
+            font-size: 16px;
+            margin-bottom: 30px;
+            color: #a0a0a0;
+            line-height: 1.6;
+        }
+        .unblock-info {
+            background: #2d2d44;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .unblock-info p {
+            margin: 5px 0;
+        }
+        .unblock-info code {
+            background: #3b3b5c;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        .close-hint {
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 20px;
+        }
+        .tiktok-logo {
+            font-size: 24px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="block-icon">🔒</div>
+        <div class="blocked-message">TikTok is Blocked</div>
+        <div class="explanation">
+            Access to TikTok has been successfully blocked by the TikTok Blocker extension.
+            Focus on your work or studies instead of scrolling through short videos!
+        </div>
+        <div class="unblock-info">
+            <p>❗️ To unblock TikTok:</p>
+            <p>1. Open your browser</p>
+            <p>2. Visit <code>chrome://extensions</code></p>
+            <p>3. Find "TikTok Blocker" and toggle it off</p>
+        </div>
+        <div class="close-hint">Click anywhere to dismiss this message</div>
+        <div class="tiktok-logo">TikTok Logo</div>
+    </div>
+
+    <script>
+        document.addEventListener('click', function() {
+            setTimeout(() => {
+                window.close();
+            }, 500);
+        });
+    </script>
+</body>
+</html>

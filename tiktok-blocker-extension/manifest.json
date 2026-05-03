@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Blocker",
+  "version": "2.0",
+  "description": "Blocks access to TikTok website and specific users with scam analysis",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage", "webNavigation"],
+  "host_permissions": [
+    "https://www.tiktok.com/*",
+    "https://m.tiktok.com/*",
+    "https://tiktok.com/*",
+    "http://localhost:8000/*",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
